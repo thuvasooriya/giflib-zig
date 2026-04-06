@@ -1,0 +1,22 @@
+.{
+    .name = .giflib,
+    .version = "5.2.2",
+    .fingerprint = 0x7812c17ca0205ca2,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{
+        .zig_build_helper = .{
+            .url = "git+https://github.com/thuvasooriya/zig-build-helper.git#main",
+            .hash = "zig_build_helper-0.1.0-R4iqbKZ7AACrLlgp90FWp48lKilvLrSEARt3lPv-SpN2",
+        },
+        .upstream = .{
+            .url = "git+https://git.code.sf.net/p/giflib/code?ref=5.2.2#7cad0c7f5aaf5723b814549c024cac8c7d735077",
+            .hash = "N-V-__8AAKfDIADJK-U-R5HwCFLAQbk9Nos6BPYkrk-StFhi",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "README.md",
+    },
+}
